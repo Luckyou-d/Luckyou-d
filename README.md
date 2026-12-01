@@ -13,6 +13,9 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zauberzeug/nicegui#6538](https://github.com/zauberzeug/nicegui/pull/6538)：Use a monotonic clock for the elapsed times
+- [zauberzeug/nicegui#6537](https://github.com/zauberzeug/nicegui/pull/6537)：Fix the blocked port probe so cancelling the browser schedule works
+- [zauberzeug/nicegui#6536](https://github.com/zauberzeug/nicegui/pull/6536)：Fix a table's server-side rows number being overwritten on mount
 - [Tencent/teamai-cli#2007](https://github.com/Tencent/teamai-cli/pull/2007)：test(dashboard): create the scope test's symlink the way the helpers do
 - [Tencent/teamai-cli#2006](https://github.com/Tencent/teamai-cli/pull/2006)：test(dashboard): point the temp home at USERPROFILE too
 - [Tencent/teamai-cli#2108](https://github.com/Tencent/teamai-cli/pull/2108)：test(trae): give the shared-file case a budget the loaded runner has time for

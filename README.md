@@ -13,6 +13,8 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zauberzeug/nicegui#6546](https://github.com/zauberzeug/nicegui/pull/6546)：Keep a sanitized number inside the limits and on the precision grid
+- [zauberzeug/nicegui#6545](https://github.com/zauberzeug/nicegui/pull/6545)：Put the main file's directory on `sys.path` while the simulation runs
 - [zauberzeug/nicegui#6538](https://github.com/zauberzeug/nicegui/pull/6538)：Use a monotonic clock for the elapsed times
 - [zauberzeug/nicegui#6537](https://github.com/zauberzeug/nicegui/pull/6537)：Fix the blocked port probe so cancelling the browser schedule works
 - [zauberzeug/nicegui#6536](https://github.com/zauberzeug/nicegui/pull/6536)：Fix a table's server-side rows number being overwritten on mount

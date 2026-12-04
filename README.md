@@ -13,6 +13,10 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zhayujie/CowAgent#4167](https://github.com/zhayujie/CowAgent/pull/4167)：fix(browser): bound the Chrome start-up and teardown waits with a monotonic clock
+- [zhayujie/CowAgent#4169](https://github.com/zhayujie/CowAgent/pull/4169)：fix(logs): cap the log tail stream with a monotonic clock
+- [zhayujie/CowAgent#4166](https://github.com/zhayujie/CowAgent/pull/4166)：fix(subagent): measure the run budget with a monotonic clock
+- [zhayujie/CowAgent#4161](https://github.com/zhayujie/CowAgent/pull/4161)：fix(stream): measure the keep-alive deadline with a monotonic clock
 - [zauberzeug/nicegui#6546](https://github.com/zauberzeug/nicegui/pull/6546)：Keep a sanitized number inside the limits and on the precision grid
 - [zauberzeug/nicegui#6545](https://github.com/zauberzeug/nicegui/pull/6545)：Put the main file's directory on `sys.path` while the simulation runs
 - [zauberzeug/nicegui#6538](https://github.com/zauberzeug/nicegui/pull/6538)：Use a monotonic clock for the elapsed times

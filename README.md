@@ -13,6 +13,9 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zauberzeug/nicegui#6559](https://github.com/zauberzeug/nicegui/pull/6559)：Keep ui.range's value inside its bounds when they shrink
+- [Tencent/WeKnora#6355](https://github.com/Tencent/WeKnora/pull/6355)：fix(ipclass): classify IPv4-translated addresses by their payload
+- [zauberzeug/nicegui#6558](https://github.com/zauberzeug/nicegui/pull/6558)：Document how the table selection relates to replaced rows
 - [zhayujie/CowAgent#4167](https://github.com/zhayujie/CowAgent/pull/4167)：fix(browser): bound the Chrome start-up and teardown waits with a monotonic clock
 - [zhayujie/CowAgent#4169](https://github.com/zhayujie/CowAgent/pull/4169)：fix(logs): cap the log tail stream with a monotonic clock
 - [zhayujie/CowAgent#4166](https://github.com/zhayujie/CowAgent/pull/4166)：fix(subagent): measure the run budget with a monotonic clock

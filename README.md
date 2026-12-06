@@ -13,6 +13,8 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zhayujie/CowAgent#4168](https://github.com/zhayujie/CowAgent/pull/4168)：fix(web): measure the SSE stream timings with a monotonic clock
+- [Tencent/teamai-cli#2309](https://github.com/Tencent/teamai-cli/pull/2309)：test: give the two slow Windows cases a budget their work needs
 - [zauberzeug/nicegui#6559](https://github.com/zauberzeug/nicegui/pull/6559)：Keep ui.range's value inside its bounds when they shrink
 - [Tencent/WeKnora#6355](https://github.com/Tencent/WeKnora/pull/6355)：fix(ipclass): classify IPv4-translated addresses by their payload
 - [zauberzeug/nicegui#6558](https://github.com/zauberzeug/nicegui/pull/6558)：Document how the table selection relates to replaced rows

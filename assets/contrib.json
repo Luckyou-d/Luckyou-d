@@ -3,7 +3,7 @@
   "scope": "upstream",
   "visibility": "public",
   "query": "author:Luckyou-d type:pr is:merged is:public -user:Luckyou-d",
-  "total_merged": 26,
+  "total_merged": 28,
   "last_merged": "2026-12",
   "complete": true,
   "repo_count": 7,
@@ -23,8 +23,22 @@
       "prs_exact": true
     },
     {
+      "repo": "zhayujie/CowAgent",
+      "stars": 48250,
+      "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "owner": "zhayujie",
+      "logo": {
+        "kind": "raster",
+        "b64": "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",
+        "mime": "image/jpeg"
+      },
+      "logo_src": "avatar",
+      "prs": 5,
+      "prs_exact": true
+    },
+    {
       "repo": "bytedance/deer-flow",
-      "stars": 86152,
+      "stars": 86177,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -37,22 +51,8 @@
       "prs_exact": true
     },
     {
-      "repo": "zhayujie/CowAgent",
-      "stars": 48235,
-      "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "owner": "zhayujie",
-      "logo": {
-        "kind": "raster",
-        "b64": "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",
-        "mime": "image/jpeg"
-      },
-      "logo_src": "avatar",
-      "prs": 4,
-      "prs_exact": true
-    },
-    {
       "repo": "Tencent/teamai-cli",
-      "stars": 6017,
+      "stars": 6018,
       "desc": "Make Every Team AI Native",
       "owner": "Tencent",
       "logo": {
@@ -61,12 +61,12 @@
         "mime": "image/png"
       },
       "logo_src": "avatar",
-      "prs": 3,
+      "prs": 4,
       "prs_exact": true
     },
     {
       "repo": "Tencent/WeKnora",
-      "stars": 38899,
+      "stars": 38947,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -80,7 +80,7 @@
     },
     {
       "repo": "huggingface/smolagents",
-      "stars": 30672,
+      "stars": 30683,
       "desc": "🤗 smolagents: a barebones library for agents that think in code.",
       "owner": "huggingface",
       "logo": {
@@ -107,5 +107,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-05T12:18:01.324034+00:00"
+  "generated_at": "2026-12-06T12:15:50.764242+00:00"
 }

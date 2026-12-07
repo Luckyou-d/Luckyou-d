@@ -3,14 +3,14 @@
   "scope": "upstream",
   "visibility": "public",
   "query": "author:Luckyou-d type:pr is:merged is:public -user:Luckyou-d",
-  "total_merged": 28,
+  "total_merged": 29,
   "last_merged": "2026-12",
   "complete": true,
   "repo_count": 7,
   "repos": [
     {
       "repo": "zauberzeug/nicegui",
-      "stars": 16382,
+      "stars": 16386,
       "desc": "Create web-based user interfaces with Python. The nice way.",
       "owner": "zauberzeug",
       "logo": {
@@ -19,12 +19,12 @@
         "mime": "image/png"
       },
       "logo_src": "avatar",
-      "prs": 12,
+      "prs": 13,
       "prs_exact": true
     },
     {
       "repo": "zhayujie/CowAgent",
-      "stars": 48250,
+      "stars": 48274,
       "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "owner": "zhayujie",
       "logo": {
@@ -38,7 +38,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 86177,
+      "stars": 86219,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -52,7 +52,7 @@
     },
     {
       "repo": "Tencent/teamai-cli",
-      "stars": 6018,
+      "stars": 6024,
       "desc": "Make Every Team AI Native",
       "owner": "Tencent",
       "logo": {
@@ -66,7 +66,7 @@
     },
     {
       "repo": "Tencent/WeKnora",
-      "stars": 38947,
+      "stars": 39046,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -80,7 +80,7 @@
     },
     {
       "repo": "huggingface/smolagents",
-      "stars": 30683,
+      "stars": 30708,
       "desc": "🤗 smolagents: a barebones library for agents that think in code.",
       "owner": "huggingface",
       "logo": {
@@ -94,7 +94,7 @@
     },
     {
       "repo": "langgenius/graphon",
-      "stars": 91,
+      "stars": 92,
       "desc": "Graphon is a Python graph execution engine for agentic AI workflows.",
       "owner": "langgenius",
       "logo": {
@@ -107,5 +107,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-06T12:15:50.764242+00:00"
+  "generated_at": "2026-12-07T13:53:18.675839+00:00"
 }

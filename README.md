@@ -13,6 +13,7 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zauberzeug/nicegui#6569](https://github.com/zauberzeug/nicegui/pull/6569)：Keep ui.range's value inside its bounds
 - [zauberzeug/nicegui#6547](https://github.com/zauberzeug/nicegui/pull/6547)：Select the existing option when its label is typed in add-unique mode
 - [zhayujie/CowAgent#4168](https://github.com/zhayujie/CowAgent/pull/4168)：fix(web): measure the SSE stream timings with a monotonic clock
 - [Tencent/teamai-cli#2309](https://github.com/Tencent/teamai-cli/pull/2309)：test: give the two slow Windows cases a budget their work needs

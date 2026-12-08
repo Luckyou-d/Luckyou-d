@@ -3,14 +3,14 @@
   "scope": "upstream",
   "visibility": "public",
   "query": "author:Luckyou-d type:pr is:merged is:public -user:Luckyou-d",
-  "total_merged": 29,
+  "total_merged": 30,
   "last_merged": "2026-12",
   "complete": true,
   "repo_count": 7,
   "repos": [
     {
       "repo": "zauberzeug/nicegui",
-      "stars": 16386,
+      "stars": 16393,
       "desc": "Create web-based user interfaces with Python. The nice way.",
       "owner": "zauberzeug",
       "logo": {
@@ -19,12 +19,12 @@
         "mime": "image/png"
       },
       "logo_src": "avatar",
-      "prs": 13,
+      "prs": 14,
       "prs_exact": true
     },
     {
       "repo": "zhayujie/CowAgent",
-      "stars": 48274,
+      "stars": 48278,
       "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "owner": "zhayujie",
       "logo": {
@@ -38,7 +38,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 86219,
+      "stars": 86259,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -52,7 +52,7 @@
     },
     {
       "repo": "Tencent/teamai-cli",
-      "stars": 6024,
+      "stars": 6029,
       "desc": "Make Every Team AI Native",
       "owner": "Tencent",
       "logo": {
@@ -66,7 +66,7 @@
     },
     {
       "repo": "Tencent/WeKnora",
-      "stars": 39046,
+      "stars": 39121,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -80,7 +80,7 @@
     },
     {
       "repo": "huggingface/smolagents",
-      "stars": 30708,
+      "stars": 30723,
       "desc": "🤗 smolagents: a barebones library for agents that think in code.",
       "owner": "huggingface",
       "logo": {
@@ -107,5 +107,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-07T13:53:18.675839+00:00"
+  "generated_at": "2026-12-08T14:42:27.796430+00:00"
 }

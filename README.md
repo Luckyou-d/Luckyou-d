@@ -13,6 +13,12 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zauberzeug/nicegui#6568](https://github.com/zauberzeug/nicegui/pull/6568)：Fix multi-upload batching for handlers registered via method
+- [zhayujie/CowAgent#4273](https://github.com/zhayujie/CowAgent/pull/4273)：test: keep the Windows system variables and decode child output as UTF-8
+- [zhayujie/CowAgent#4274](https://github.com/zhayujie/CowAgent/pull/4274)：test: write fixtures with LF and build media URLs with native separators
+- [zhayujie/CowAgent#4277](https://github.com/zhayujie/CowAgent/pull/4277)：test: skip the symlink cases where the platform denies symlinks
+- [zhayujie/CowAgent#4275](https://github.com/zhayujie/CowAgent/pull/4275)：fix(cli): keep console output from failing on encodings without the status glyphs
+- [zhayujie/CowAgent#4276](https://github.com/zhayujie/CowAgent/pull/4276)：fix(skill): write an installed SKILL.md with the bytes it was downloaded as
 - [zauberzeug/nicegui#6569](https://github.com/zauberzeug/nicegui/pull/6569)：Keep ui.range's value inside its bounds
 - [zauberzeug/nicegui#6547](https://github.com/zauberzeug/nicegui/pull/6547)：Select the existing option when its label is typed in add-unique mode
 - [zhayujie/CowAgent#4168](https://github.com/zhayujie/CowAgent/pull/4168)：fix(web): measure the SSE stream timings with a monotonic clock

@@ -13,6 +13,10 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [Tencent/teamai-cli#2009](https://github.com/Tencent/teamai-cli/pull/2009)：fix(lint): stop the plugin's paths at the drive, and resolve without the cwd
+- [zhayujie/CowAgent#4300](https://github.com/zhayujie/CowAgent/pull/4300)：fix(python): read the process memory on Windows so the limit is enforced
+- [zhayujie/CowAgent#4299](https://github.com/zhayujie/CowAgent/pull/4299)：test: fix the POSIX-only assumptions that fail on Windows
+- [zhayujie/CowAgent#4301](https://github.com/zhayujie/CowAgent/pull/4301)：test: isolate the home directory on Windows too
 - [zauberzeug/nicegui#6568](https://github.com/zauberzeug/nicegui/pull/6568)：Fix multi-upload batching for handlers registered via method
 - [zhayujie/CowAgent#4273](https://github.com/zhayujie/CowAgent/pull/4273)：test: keep the Windows system variables and decode child output as UTF-8
 - [zhayujie/CowAgent#4274](https://github.com/zhayujie/CowAgent/pull/4274)：test: write fixtures with LF and build media URLs with native separators

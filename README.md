@@ -13,6 +13,8 @@
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
+- [zhayujie/CowAgent#4319](https://github.com/zhayujie/CowAgent/pull/4319)：test: account for the Windows code page prefix and symlink privileges in the shell sandbox tests
+- [zauberzeug/nicegui#6578](https://github.com/zauberzeug/nicegui/pull/6578)：Clamp element values through a single hook in ValueElement
 - [Tencent/teamai-cli#2009](https://github.com/Tencent/teamai-cli/pull/2009)：fix(lint): stop the plugin's paths at the drive, and resolve without the cwd
 - [zhayujie/CowAgent#4300](https://github.com/zhayujie/CowAgent/pull/4300)：fix(python): read the process memory on Windows so the limit is enforced
 - [zhayujie/CowAgent#4299](https://github.com/zhayujie/CowAgent/pull/4299)：test: fix the POSIX-only assumptions that fail on Windows

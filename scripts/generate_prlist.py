@@ -73,7 +73,8 @@ def fetch_merged_prs(user: str, token: str | None, max_pages: int) -> list[dict]
     return items
 
 
-def render_list(items: list[dict]) -> str:
+def render_list(items: list[dict], user: str, per_repo: int = 2) -> str:
+    """按仓库分组：每个仓库显示 PR 总数 + 最近 per_repo 条代表 PR。"""
     if not items:
         return "- 暂无已合并的公开 PR。"
 
@@ -81,14 +82,31 @@ def render_list(items: list[dict]) -> str:
         pr = item.get("pull_request") or {}
         return pr.get("merged_at") or item.get("closed_at") or ""
 
-    items = sorted(items, key=merged_at, reverse=True)
-    lines: list[str] = []
+    groups: dict[str, list[dict]] = {}
     for item in items:
         repo = (item.get("repository_url") or "").split("/repos/")[-1]
-        number = item.get("number")
-        title = (item.get("title") or "").replace("[", "\\[").replace("]", "\\]")
-        url = item.get("html_url") or ""
-        lines.append(f"- [{repo}#{number}]({url})：{title}")
+        groups.setdefault(repo, []).append(item)
+
+    lines: list[str] = []
+    for repo, prs in sorted(
+        groups.items(), key=lambda kv: (-len(kv[1]), kv[0].lower())
+    ):
+        prs.sort(key=merged_at, reverse=True)
+        links = " ".join(
+            f"[#{p.get('number')}]({p.get('html_url') or ''})"
+            for p in prs[: max(1, per_repo)]
+        )
+        plural = "PR" if len(prs) == 1 else "PRs"
+        lines.append(
+            f"- [**{repo}**](https://github.com/{repo}) — {len(prs)} {plural} · {links}"
+        )
+
+    query = urllib.parse.quote(f"is:pr is:merged author:{user} -user:{user}")
+    lines.append("")
+    lines.append(
+        f"[查看全部 {len(items)} 条已合并 PR →]"
+        f"(https://github.com/search?q={query}&type=pullrequests)"
+    )
     return "\n".join(lines)
 
 
@@ -97,6 +115,7 @@ def main() -> int:
     parser.add_argument("user", help="GitHub 用户名")
     parser.add_argument("--out", default=".", help="README.md 所在目录")
     parser.add_argument("--max-pages", type=int, default=10)
+    parser.add_argument("--per-repo", type=int, default=2, help="每个仓库展示几条代表 PR")
     parser.add_argument("--token", help="GitHub token；默认读 GH_TOKEN / GITHUB_TOKEN")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
@@ -122,7 +141,7 @@ def main() -> int:
         print(str(e), file=sys.stderr)
         return 1
 
-    block = render_list(items)
+    block = render_list(items, args.user, args.per_repo)
     new_text, count = re.subn(
         re.escape(BEGIN) + r".*?" + re.escape(END),
         BEGIN + "\n" + block + "\n" + END,

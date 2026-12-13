@@ -3,6 +3,16 @@
   <img src="./assets/hero-light.svg" width="100%" alt="杜航宇 · 构建 Coding Agent，持续向一线 AI 开源仓库贡献代码 · 2028 届本科在读 · 专注 Coding Agent / MCP / Agent Harness">
 </picture>
 
+## 代表项目
+
+### [Meridian CRM](https://github.com/Luckyou-d/Meridian-CRM)
+
+AI-native 跨境 CRM：把 WhatsApp / Telegram 等渠道差异收敛为统一能力契约，让 Agent 在受控范围内读取客户事实、分析商机并产出带来源的报告。
+
+`Next.js 16` · `React 19` · `TypeScript` · `Supabase / Postgres RLS` · `Pi Agent Runtime` · `MCP` · `Docker`
+
+[在线演示](https://meridian.harveydu.top) · [仓库](https://github.com/Luckyou-d/Meridian-CRM) · [架构文档](https://github.com/Luckyou-d/Meridian-CRM/tree/main/docs/architecture)
+
 <!-- CONTRIB:BEGIN -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg">

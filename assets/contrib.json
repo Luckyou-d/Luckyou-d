@@ -3,14 +3,14 @@
   "scope": "upstream",
   "visibility": "public",
   "query": "author:Luckyou-d type:pr is:merged is:public -user:Luckyou-d",
-  "total_merged": 48,
+  "total_merged": 50,
   "last_merged": "2026-12",
   "complete": true,
-  "repo_count": 7,
+  "repo_count": 8,
   "repos": [
     {
       "repo": "zhayujie/CowAgent",
-      "stars": 48330,
+      "stars": 48342,
       "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "owner": "zhayujie",
       "logo": {
@@ -24,7 +24,7 @@
     },
     {
       "repo": "zauberzeug/nicegui",
-      "stars": 16405,
+      "stars": 16408,
       "desc": "Create web-based user interfaces with Python. The nice way.",
       "owner": "zauberzeug",
       "logo": {
@@ -38,7 +38,7 @@
     },
     {
       "repo": "Tencent/teamai-cli",
-      "stars": 6056,
+      "stars": 6064,
       "desc": "Make Every Team AI Native",
       "owner": "Tencent",
       "logo": {
@@ -52,7 +52,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 86413,
+      "stars": 86448,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -65,8 +65,22 @@
       "prs_exact": true
     },
     {
+      "repo": "alibaba/arthas",
+      "stars": 37649,
+      "desc": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas",
+      "owner": "alibaba",
+      "logo": {
+        "kind": "raster",
+        "b64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAE+UlEQVR4nOyYe3BNVxfAf3m5eYkQfL48fPhUiHdkqq20qpmhiqjSP6hOzRgTU/oH7RQdSpG2iEyNacuYlqKTpqYSKpog0ypCqIhEPSIPLmlyc0XleuTmeTorzk5L0ejEzO10r3OH9dg72b971lpnnXgahsE/WdyVogE0gAbQABpAA2gADaABNIAG0AAaQAP8ywA8lfLIpKKIkhwcdvzaEx5NUJgKtI64Paq/Sly3s28dB7dSXiDmwNG0D+b4DmJm8vIytchlAfatI+ltam/x2JMMHE3vp+kWicWPa+W8Fc6qMwLjoilUX8uGGRzczMQlPBdHYBcVaLrc3Giow8NL2S5YxFvmyOkt/jw+SU5/Mp28DBWD5AUMGkNAJ2W72h3Iy2DfJ6KMnEXhEUqO0z2S4AgzeiSZn1J5P9c0W+syWlEWDDKmYMwOM8oKlEtJ6Rljmq+xf5OyW01ar4idN5nuT+f/s/yYdMy7ZNmz+LdnTooYV6xSxB6eLpZC3n6E9afawaV8/htOnRNbIV4WekVTW83ZH+XQq8fTIYQRM+jYVW1zqTbqqGDPx5SexttfGAaMottgM7R/I87r9B9JcG/T44oAehZq1VnoykWKjorm5U3kOOWFSiuF2aL0fEIGm6PfYDQS0Jk+w7mYi61IQoPHSva3UAoOyRPa3YOoF5XrYUS1oz9JQqz0xNufc4eU1zCykkzn4WSjocF4zVvM+BgJbZxlhqpsanULZOULsmuaj7IfTu5zBy6cIOdb0bx8qKtm1yrmpty1RC53d+I2YTTQ7j/K5SIptG0hGPQaJtNYWgI5O7l8mtCIOxdBYyNZX1Jfx/8G0TdGeeFUJpmfcsUqjXXyCkKaNmYlsWcttmJJucAuDBjFS4ulXzXL4WR2r+a6XX7p5JV0CBVv+hoObKbyEm5uBIUSNYFx8/44Td2riAuzyd0tSux8YuJkp9FI6nIVvlPy95KXTvExZTddaQn0Hi7t/8QuVjwvzwT7Bb54g1/OEj2VqYmUFZCWwFfz1QZkceY6IkbIm0NWEh9NEmdBFtvfw17CmDeZsEjeK7YtImPtX92BHfHyb0AnLP5cLSVsANaTZH/NxMXS3Vsir28lpI+U+Gdx8uXlZTBkPEuyyE2jopj8vbTxob4Ga57aAO4ezE3Ft50oOz+gKJtLp+j1FO9kkr9Hbma1Q774hro7dt0DoCTHzH6HnfgRyguNDexOZPp6ZT9QfNvJf80DRVUFJ9JIHC8/JDKWnkP52Y9b18yoCeBpplPzLkcFmev5fKYY0a9KAnt4yjQODwSQ7AefAMm2ZsnLoKqcA1ska1si25cybIoAiwE9okhfI6eXQXW2HOLGVTPUfNXXkLKU8Gf4foPYXhbC+pHS9O5m8ZNdZeeodarV9wMoPMLJ70SJiWPySuWF1Hi2LTTbUc+hynt/qa9h2XBTHzdPBorBYzm0VRg+HCnVGRRK+Xlzwe1PG1/pE9uXmun0SqI8W4bEcuYHam7y7lBC+xLQUSrkQaNElQ2HTZRO3fFuq7zgvIG9WBRPi3TMSqvoQV3xDeTyKekqFn869+DXUm5USig4Att5KdmQiN/L5uplmfO829I9iqoynDex+Mou+wWcDtzcCe0nZVpplbeIIDXt2Qql4v2DxFlRQn0tfoFmg9KzkEvMQhpAA2gADaABNIAG0AAaQANoAA2gATTA3wT4bQCMsPSjiWBcZwAAAABJRU5ErkJggg==",
+        "mime": "image/png"
+      },
+      "logo_src": "avatar",
+      "prs": 2,
+      "prs_exact": true
+    },
+    {
       "repo": "Tencent/WeKnora",
-      "stars": 39430,
+      "stars": 39472,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -80,7 +94,7 @@
     },
     {
       "repo": "huggingface/smolagents",
-      "stars": 30805,
+      "stars": 30820,
       "desc": "🤗 smolagents: a barebones library for agents that think in code.",
       "owner": "huggingface",
       "logo": {
@@ -107,5 +121,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-13T18:04:37.544964+00:00"
+  "generated_at": "2026-12-14T19:44:06.014879+00:00"
 }

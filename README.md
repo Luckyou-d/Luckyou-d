@@ -23,8 +23,8 @@ AI-native 跨境 CRM：把 WhatsApp / Telegram 等渠道差异收敛为统一能
 ## 开源贡献
 
 <!-- PRLIST:BEGIN -->
-- [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) — 22 PRs · [#4418](https://github.com/zhayujie/CowAgent/pull/4418) [#4405](https://github.com/zhayujie/CowAgent/pull/4405)
-- [**zauberzeug/nicegui**](https://github.com/zauberzeug/nicegui) — 17 PRs · [#6601](https://github.com/zauberzeug/nicegui/pull/6601) [#6578](https://github.com/zauberzeug/nicegui/pull/6578)
+- [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) — 25 PRs · [#4456](https://github.com/zhayujie/CowAgent/pull/4456) [#4455](https://github.com/zhayujie/CowAgent/pull/4455)
+- [**zauberzeug/nicegui**](https://github.com/zauberzeug/nicegui) — 18 PRs · [#6623](https://github.com/zauberzeug/nicegui/pull/6623) [#6601](https://github.com/zauberzeug/nicegui/pull/6601)
 - [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) — 5 PRs · [#2009](https://github.com/Tencent/teamai-cli/pull/2009) [#2309](https://github.com/Tencent/teamai-cli/pull/2309)
 - [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) — 4 PRs · [#8423](https://github.com/bytedance/deer-flow/pull/8423) [#8153](https://github.com/bytedance/deer-flow/pull/8153)
 - [**alibaba/arthas**](https://github.com/alibaba/arthas) — 2 PRs · [#3306](https://github.com/alibaba/arthas/pull/3306) [#3303](https://github.com/alibaba/arthas/pull/3303)
@@ -32,7 +32,7 @@ AI-native 跨境 CRM：把 WhatsApp / Telegram 等渠道差异收敛为统一能
 - [**langgenius/graphon**](https://github.com/langgenius/graphon) — 1 PR · [#392](https://github.com/langgenius/graphon/pull/392)
 - [**Tencent/WeKnora**](https://github.com/Tencent/WeKnora) — 1 PR · [#6355](https://github.com/Tencent/WeKnora/pull/6355)
 
-[查看全部 53 条已合并 PR →](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3ALuckyou-d%20-user%3ALuckyou-d&type=pullrequests)
+[查看全部 57 条已合并 PR →](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3ALuckyou-d%20-user%3ALuckyou-d&type=pullrequests)
 <!-- PRLIST:END -->
 
 <picture>

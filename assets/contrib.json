@@ -3,14 +3,14 @@
   "scope": "upstream",
   "visibility": "public",
   "query": "author:Luckyou-d type:pr is:merged is:public -user:Luckyou-d",
-  "total_merged": 58,
+  "total_merged": 60,
   "last_merged": "2026-12",
   "complete": true,
-  "repo_count": 8,
+  "repo_count": 9,
   "repos": [
     {
       "repo": "zhayujie/CowAgent",
-      "stars": 48486,
+      "stars": 48497,
       "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "owner": "zhayujie",
       "logo": {
@@ -24,7 +24,7 @@
     },
     {
       "repo": "zauberzeug/nicegui",
-      "stars": 16420,
+      "stars": 16422,
       "desc": "Create web-based user interfaces with Python. The nice way.",
       "owner": "zauberzeug",
       "logo": {
@@ -38,7 +38,7 @@
     },
     {
       "repo": "Tencent/teamai-cli",
-      "stars": 6101,
+      "stars": 6105,
       "desc": "Make Every Team AI Native",
       "owner": "Tencent",
       "logo": {
@@ -52,7 +52,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 86755,
+      "stars": 86776,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -79,8 +79,22 @@
       "prs_exact": true
     },
     {
+      "repo": "QwenLM/FlashQLA",
+      "stars": 801,
+      "desc": "high-performance linear attention kernel library built on TileLang",
+      "owner": "QwenLM",
+      "logo": {
+        "kind": "raster",
+        "b64": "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",
+        "mime": "image/jpeg"
+      },
+      "logo_src": "avatar",
+      "prs": 2,
+      "prs_exact": true
+    },
+    {
       "repo": "Tencent/WeKnora",
-      "stars": 39968,
+      "stars": 40021,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -94,7 +108,7 @@
     },
     {
       "repo": "huggingface/smolagents",
-      "stars": 30955,
+      "stars": 30977,
       "desc": "🤗 smolagents: a barebones library for agents that think in code.",
       "owner": "huggingface",
       "logo": {
@@ -105,21 +119,7 @@
       "logo_src": "avatar",
       "prs": 1,
       "prs_exact": true
-    },
-    {
-      "repo": "langgenius/graphon",
-      "stars": 92,
-      "desc": "Graphon is a Python graph execution engine for agentic AI workflows.",
-      "owner": "langgenius",
-      "logo": {
-        "kind": "raster",
-        "b64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAEeElEQVR4nOxZXUhk5R9+xvHjuP6X+Y8TMsqEBuO4XuQiA5qo+IFfyECjraZiaCDUlZsQdScNEkR5oxdChRe5EBrujDrpjS5INdg2hpKOjlOTQYsihU6mNprOifPxm1VXbWec3VZ4n9/Lnt/7PL89nuec90uM5nkeVxlRlDADzAAzwAwwA8wAM8AMMAPMADPADDADzAAzcLUMRFNyGtvb23l5edSTwXGcTqczGAyVlZUlJSVKpZKUE3D/gtvd8P2Jd1tRW0IswfsA3Xfw7QIODmXm7oe4kSbnIQd/Dra2tqjkbBgMBpvNRuUncOsdHkahJZYQRbj3HX8tX1aDbX6F5NARjYsfUwy9Xh8TEwNgb29vY2PD7/cD8Hg8NTU1Fouls7OTCmUc/H06keKvfbzWiT0//n8dyc8RC8TFUhYGyMlFX8Dr9RLN7+/v2+32rKwsEjExMSFrFPcX+cxbfHIl/+nJLzR5X37lb7xP1KUBSh7XgBQ7Ozu5ubmCBmRmZh4dHZFyEe6MR97AYw2hRyMhIaGvr89oNAJYXl6enZ3NupnzwWckE7Iz8HIRvl+G/Wuh+8OPMj+7jPc+kXMAb76Cr+59sbS0BKC8vDw/P58UzM3NjY6OAkhLS2ttbSX6GMhJaF9ACr1eL8hAb2/v1vbpqQkj/7pFKPv47hnS8Ta/wvf09Ag3AsxmM91eiLa2NoEFLBbLQ/ZYXGofyM7OFq/ChCYuTNTW1kqL8uTkpLRIAAgEAuPj42KKxsZGqo3cRpaUlCRtZD6f73oCPDa59bxNFWK8WiHzH92WmQZipH9vpEGn0xUWFgLY3d2dmpoSq+B0OtfX1wEYjcb09HT5P5+MMOeA1A4P5a1IqVQqo5D+vCzMH1siAaj+JzQAWs1DJlgcjKampunpaQA2m81kMklJUKKqiH6B1dVV8Yrk5GTiwkd9fX1cXByAkZER6dUMDw8LgyQq6okYODg4cDqdwZWU6PChUqmqqqoAbG5uOhwOl8vl9XoBVFRUaLVaqoqcgcHBQWmlUigUpaWlRF8KdXV14hVfioCIlpYW0iM3BxwOR3t7e/Cn6nQ6Ui4Fs9nMcZzf7x8bG9NohBmjVqvNZjPp4RpYWFiQXnYgEFhZWbHb7VarVRqmiYmJ3d3dAH76FX/syPU/P5CT333CLhbE6pqc/LZ1gs98Adc4eX+srq62Wq0ej0ehUEjLK8dxVHhGKM77I5/P51Or1dQ7G1qt1mq1Sqdu01sY/4aEEDH/OW4a5HxoaKihoUHuiNtCWVkZ9SI3B1QqVUdHh8vlevR3hkvCZDLFx8eLKVJSUoqLi0kJcQhxHNfV1UU9GRzHaTSajIwMo9EoLXlBNFfjpRepEyKC+4M0ilJTU91ut3DP5ubo6H8b5HSm+O+xuLg4MzNjsVjo0eB2u0kM/Tj99BE8n595qjsvwt8HniiKior6+/uph3BWoacfAwMDa2trsbGxOTk5BQUFRF8dA+Eh6pl+OmaAGWAGmAFmgBlgBpgBZoAZYAaYAWbgGTbwzwDLIcm0j6gAVwAAAABJRU5ErkJggg==",
-        "mime": "image/png"
-      },
-      "logo_src": "avatar",
-      "prs": 1,
-      "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-24T10:43:30.024494+00:00"
+  "generated_at": "2026-12-25T10:52:13.662246+00:00"
 }
